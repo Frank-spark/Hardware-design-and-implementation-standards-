@@ -1,4 +1,4 @@
-markdown
+
 # Hardware Design and Documentation Standards
 
 ## Purpose
